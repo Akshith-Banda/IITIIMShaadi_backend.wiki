@@ -148,7 +148,7 @@ List of Api's:
  * read_all_notifications  
     https://frrw8nyxd6.execute-api.us-east-1.amazonaws.com/dev/read_all_notifications
  * checkusername  
-    hhttps://frrw8nyxd6.execute-api.us-east-1.amazonaws.com/dev/checkusername
+    https://frrw8nyxd6.execute-api.us-east-1.amazonaws.com/dev/checkusername
  * get_updated_name  
     https://frrw8nyxd6.execute-api.us-east-1.amazonaws.com/dev/get_updated_name
  * checkmobile  
