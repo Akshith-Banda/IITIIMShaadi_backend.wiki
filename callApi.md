@@ -8,4 +8,5 @@ List of Api's:
  * [forgot password](forgot_password)
  * find educational institution                                                                                                                            
         https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/find_educational_institution
- 
+ * subscriber_dashboard
+        https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/subscriber_dashboard
