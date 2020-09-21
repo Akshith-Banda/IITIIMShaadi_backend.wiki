@@ -7,6 +7,8 @@ List of Api's:
  * [logout](logout)
  * [forgot password](forgot_password)
  * find educational institution
+
       method:get
+
       https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/find_educational_institution
  
