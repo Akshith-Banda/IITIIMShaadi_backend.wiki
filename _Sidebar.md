@@ -1,3 +1,3 @@
 [Home](Home)
  * [callApi](callApi)
-  * [getuserrole](getuserrole)
+  * [get user role](get_user_role)
