@@ -18,3 +18,5 @@ List of Api's:
         https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/read_notifications
  * email_verification  
         https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/email_verification
+ * upload_document  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/upload_document
