@@ -1,12 +1,17 @@
 ### callApi
 Calls Api's of the shaadi app.
 List of Api's:
- * [get user role](get_user_role)
- * [new user](new_user)
- * [check eligibilty](check_eligibilty)
- * [logout](logout)
- * [forgot password](forgot_password)
- * find educational institution                                                                                                                            
+ * get_user_role  
+        https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/get_user_role
+ * new_user  
+        https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/new_user
+ * check_eligibilty  
+        https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/check_eligibilty
+ * logout  
+        https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/logout
+ * forgot_password  
+        https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/forgot_password
+ * find_educational_institution  
         https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/find_educational_institution
  * subscriber_dashboard  
         https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/subscriber_dashboard
