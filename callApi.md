@@ -42,15 +42,15 @@ List of Api's:
     https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/partner_education_career
  * choiceof_partner  
     https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/choiceof_partner
- * country
+ * country  
     https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/country
- * partner_country
+ * partner_country  
     https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/partner_country
- * country_codes
+ * country_codes  
     https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/country_codes
- * state
+ * state  
     https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/state
- * states_acc_country
+ * states_acc_country  
     https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/states_acc_country
  * cities  
     https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/cities
