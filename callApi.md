@@ -10,3 +10,9 @@ List of Api's:
         https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/find_educational_institution
  * subscriber_dashboard
         https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/subscriber_dashboard
+ * paid_subscriber
+        https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/paid_subscriber
+ * all_notifications
+        https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/all_notifications
+ * read_notifications
+        https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/read_notifications
