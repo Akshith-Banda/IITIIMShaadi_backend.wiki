@@ -68,7 +68,7 @@ List of Api's:
  * general_settings  
     https://frrw8nyxd6.execute-api.us-east-1.amazonaws.com/dev/general_settings
  * deactivate_profile  
-    hhttps://frrw8nyxd6.execute-api.us-east-1.amazonaws.com/dev/deactivate_profile
+    https://frrw8nyxd6.execute-api.us-east-1.amazonaws.com/dev/deactivate_profile
  * contact_us  
     https://frrw8nyxd6.execute-api.us-east-1.amazonaws.com/dev/contact_us
  * my_profile  
