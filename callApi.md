@@ -104,4 +104,48 @@ List of Api's:
     https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/change_permission
  * update_profile_picture  
     https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/update_profile_picture
+ * subscription  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/subscription
+ * media_coverages  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/media_coverages
+ * success_stories  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/success_stories
+ * search_by_id  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/search_by_id
+ * search_by_keyword  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/search_by_keyword
+ * advance_search  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/advance_search
+ * get_numbers  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/get_numbers
+ * get_all_chats  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/get_all_chats
+ * generate_payment_hash_new  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/generate_payment_hash_new
+ * chat_details_new  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/chat_details_new
+ * send_chat_new  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/send_chat_new
+ * update_status_chat  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/update_status_chat
+ * payment_bank_detail_send  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/payment_bank_detail_send
+ * send_otp_again  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/send_otp_again
+ * otp_verification  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/otp_verification
+ * send_vertification  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/send_vertification
+ * accept_again  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/accept_again
+ * viewed_contacts  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/viewed_contacts
+ * read_all_notifications  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/read_all_notifications
+ * checkusername  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/checkusername
+ * get_updated_name  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/get_updated_name
+ * checkmobile  
+    https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/checkmobile
 
