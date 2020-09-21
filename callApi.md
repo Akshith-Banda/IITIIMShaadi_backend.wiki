@@ -14,5 +14,5 @@ List of Api's:
         https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/paid_subscriber
  * all_notifications
         https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/all_notifications
- * read_notifications
+ * read_notifications  
         https://lbv6unbk6f.execute-api.us-east-1.amazonaws.com/dev/read_notifications
