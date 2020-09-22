@@ -110,7 +110,7 @@ List of Api's:
  * update_profile_picture  
     https://xuhxtlv733.execute-api.us-east-1.amazonaws.com/dev/update_profile_picture
  * subscription  
-    hhttps://xuhxtlv733.execute-api.us-east-1.amazonaws.com/dev/subscription
+    https://xuhxtlv733.execute-api.us-east-1.amazonaws.com/dev/subscription
  * media_coverages  
     https://xuhxtlv733.execute-api.us-east-1.amazonaws.com/dev/media_coverages
  * success_stories  
