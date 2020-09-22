@@ -16,7 +16,7 @@ List of Api's:
  * subscriber_dashboard  
         https://xuhxtlv733.execute-api.us-east-1.amazonaws.com/dev/subscriber_dashboard
  * paid_subscriber  
-        hhttps://xuhxtlv733.execute-api.us-east-1.amazonaws.com/dev/paid_subscriber
+        https://xuhxtlv733.execute-api.us-east-1.amazonaws.com/dev/paid_subscriber
  * all_notifications  
         https://xuhxtlv733.execute-api.us-east-1.amazonaws.com/dev/all_notifications
  * read_notifications  
